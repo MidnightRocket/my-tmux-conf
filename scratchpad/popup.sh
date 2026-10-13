@@ -10,4 +10,4 @@ commandv() { command -v "$1" || reportError "$?" "Executable '$1' not found"; }
 
 # _TMUX_SOC="$(printenv TMUX | cut -d ',' -f 1)"
 
-"$TMUX_BIN" display-popup -E -e IN_CUSTOM_SHELL=scratch-pad -b rounded -w "90%" -h "90%" -d "#{pane_current_path}" -T "Scratchpad" "$@" || true
+"$TMUX_BIN" display-popup -E -e IN_CUSTOM_SHELL=scratchpad -b rounded -w "90%" -h "90%" -d "#{pane_current_path}" -T "Scratchpad" "$@" || true
